@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skill Progress</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- <div class="navbar">
+    <h2>EduHire</h2>
+    <div>
+        <a href="/student/dashboard">Dashboard</a>
+        <a href="/student/jobs">Jobs</a>
+        <a href="/auth/logout">Logout</a>
+    </div>
+</div> -->
+
+<div class="container">
+    <h1>My Skill Progress</h1>
+
+    <div class="dashboard-grid">
+        {% for skill in skills %}
+        <div class="dashboard-card">
+            <h3>{{ skill }}</h3>
+            <p>Progress: In Progress</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>EduHire</h2>
+    <div>
+        <a href="/jobs/list">Browse Jobs</a>
+        <a href="/jobs/applications">My Applications</a>
+        <a href="/auth/logout">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+    <h1>Student Dashboard</h1>
+
+    <div class="dashboard-grid">
+        <div class="dashboard-card">
+            <h3>Browse Jobs</h3>
+            <p>Find jobs that match your skills</p>
+            <a href="/jobs/list" class="btn">View Jobs</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Applications</h3>
+            <p>Track your job applications</p>
+            <a href="/jobs/applications" class="btn">My Applications</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Profile</h3>
+            <p>Update your information</p>
+            <a href="#" class="btn">Edit Profile</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+ -->
+
+
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard - EduHire</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- Navbar -->
+<!-- <div class="navbar">
+    <h2 class="logo">EduHire</h2>
+    <div class="nav-links">
+        <a href="/student/jobs">Browse Jobs</a>
+        <a href="/student/recommended">Recommended</a>
+        <a href="/student/applications">My Applications</a>
+        <a href="/student/profile">Profile</a>
+        <a href="/auth/logout" class="logout">Logout</a>
+    </div>
+</div> -->
+
+<!-- Main Container -->
+<div class="container">
+    <h1>Welcome to Your Dashboard 👋</h1>
+    <p class="subtitle">Track your career progress, skills, and applications</p>
+
+    <div class="dashboard-grid">
+
+        <!-- Browse Jobs -->
+        <div class="dashboard-card">
+            <h3>Browse Jobs</h3>
+            <p>Find jobs that match your skills and interests.</p>
+            <a href="/student/jobs" class="btn">View Jobs</a>
+        </div>
+
+        <!-- Recommended Jobs -->
+        <div class="dashboard-card">
+            <h3>Recommended Jobs</h3>
+            <p>Jobs specially suggested for your profile.</p>
+            <a href="/student/recommended" class="btn">View Recommendations</a>
+        </div>
+
+        <!-- Applications -->
+        <div class="dashboard-card">
+            <h3>My Applications</h3>
+            <p>Track all your applied jobs and statuses.</p>
+            <a href="/student/applications" class="btn">Track Applications</a>
+        </div>
+
+        <!-- Skill Progress -->
+        <div class="dashboard-card">
+            <h3>Skill Progress</h3>
+            <p>See how your skills are improving.</p>
+            <a href="/student/skill-progress" class="btn">View Skills</a>
+        </div>
+
+        <!-- Analytics -->
+        <div class="dashboard-card">
+            <h3>Analytics</h3>
+            <p>View your application performance.</p>
+            <a href="/student/analytics" class="btn">View Analytics</a>
+        </div>
+
+        <!-- Profile -->
+        <div class="dashboard-card">
+            <h3>Profile</h3>
+            <p>Update your personal and academic details.</p>
+            <a href="/student/profile" class="btn">Edit Profile</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

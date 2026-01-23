@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Job</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- <div class="navbar">
+    <h2>EduHire</h2>
+    <div>
+        <a href="/company/dashboard">Dashboard</a>
+        <a href="/auth/logout">Logout</a>
+    </div>
+</div> -->
+
+<div class="container">
+    <h1>Post New Job</h1>
+
+    <div class="card">
+        <form method="POST">
+
+            <div class="form-group">
+                <label>Job Title</label>
+                <input type="text" name="title" required>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea name="description" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Skills Required</label>
+                <input type="text" name="skills">
+            </div>
+
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" name="location">
+            </div>
+
+            <div class="form-group">
+                <label>Minimum CGPA</label>
+                <input type="number" step="0.01" name="min_cgpa" min="0" max="10">
+            </div>
+
+            <button type="submit" class="btn full-width">Post Job</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

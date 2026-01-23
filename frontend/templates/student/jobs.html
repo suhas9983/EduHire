@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Browse Jobs</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Available Jobs</h1>
+
+    <div class="dashboard-grid">
+        {% for job in jobs %}
+        <div class="dashboard-card">
+            <h3>{{ job.title }}</h3>
+            <p>Skills: {{ job.required_skills }}</p>
+            <a href="{{ url_for('jobs.apply_job', job_id=job.id) }}" class="btn">Apply</a>
+
+        </div>
+        {% endfor %}
+    </div>
+
+    <br>
+    <a href="/jobs/applications">My Applications</a>
+</div>
+
+</body>
+</html>

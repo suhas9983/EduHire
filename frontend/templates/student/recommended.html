@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommended Jobs</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- <h2>Recommended Jobs for You</h2> -->
+
+    {% if jobs %}
+        <ul>
+            {% for job in jobs %}
+                <li>
+                    <strong>{{ job.title }}</strong><br>
+                    Skills: {{ job.required_skills }}<br>
+                    <a href="/student/apply/{{ job.id }}">Apply</a>
+                </li>
+                <hr>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No recommended jobs found.</p>
+    {% endif %}
+
+    <br>
+    <a href="/student/jobs">Back to Jobs</a>
+</body>
+</html>

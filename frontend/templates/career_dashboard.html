@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Dashboard - EduHire</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- Navbar -->
+<!-- <div class="navbar">
+    <h2 class="logo">EduHire</h2>
+    <div class="nav-links">
+        <a href="/student/dashboard">Dashboard</a>
+        <a href="/student/jobs">Browse Jobs</a>
+        <a href="/student/recommended">Recommended</a>
+        <a href="/student/applications">Applications</a>
+        <a href="/student/profile">Profile</a>
+        <a href="/auth/logout" class="logout">Logout</a>
+    </div>
+</div> -->
+
+<!-- Main Container -->
+<div class="container">
+    <h1>Career Dashboard 🚀</h1>
+    <p class="subtitle">Your personalized career insights and recommendations</p>
+
+    <div class="dashboard-grid">
+
+        <!-- Recommended Jobs -->
+        <div class="dashboard-card">
+            <h3>Recommended Jobs</h3>
+            <p>Based on your skills, branch, and interests.</p>
+            <a href="/student/recommended" class="btn">View Jobs</a>
+        </div>
+
+        <!-- Skill Progress -->
+        <div class="dashboard-card">
+            <h3>Skill Progress</h3>
+            <p>Track your learning and improvement.</p>
+            <a href="/student/skill-progress" class="btn">View Progress</a>
+        </div>
+
+        <!-- Eligibility Checker -->
+        <div class="dashboard-card">
+            <h3>Eligibility Checker</h3>
+            <p>Check if you meet job requirements.</p>
+            <a href="/student/jobs" class="btn">Check Now</a>
+        </div>
+
+        <!-- Internship to Job -->
+        <div class="dashboard-card">
+            <h3>Internships → Jobs</h3>
+            <p>Internships with high conversion chances.</p>
+            <a href="#" class="btn">View Internships</a>
+        </div>
+
+        <!-- Analytics -->
+        <div class="dashboard-card">
+            <h3>Career Analytics</h3>
+            <p>See your career growth insights.</p>
+            <a href="/student/analytics" class="btn">View Analytics</a>
+        </div>
+
+        <!-- Interview Prep -->
+        <div class="dashboard-card">
+            <h3>Interview Preparation</h3>
+            <p>Practice questions & guides.</p>
+            <a href="#" class="btn">Start Preparing</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
